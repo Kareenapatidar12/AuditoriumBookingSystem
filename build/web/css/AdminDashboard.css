@@ -1,0 +1,98 @@
+   * {
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background-color: #f4f3ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header Section */
+        .header {
+            background-color:#b13a2c;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .header h2 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .logout-btn {
+            background-color: white;
+            color:#b13a2c;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .logout-btn:hover {
+            background-color:#ddd;
+        }
+
+        /* Content Section */
+        .container {
+            padding: 40px;
+            text-align: center;
+        }
+
+        h3 {
+            color:#b13a2c;
+            margin-bottom: 25px;
+            font-size: 22px;
+        }
+
+        .card-box {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            padding: 30px;
+            width: 250px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h4 {
+            color:#b13a2c;
+            margin-bottom: 10px;
+        }
+
+        .card a {
+            display: inline-block;
+            background-color:#b13a2c;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .card a:hover {
+            background-color: #5e0acc;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 40px;
+            color: gray;
+            font-size: 13px;
+        }

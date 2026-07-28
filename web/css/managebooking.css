@@ -1,0 +1,66 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Dec 18, 2025, 7:54:21 AM
+    Author     : Goriii
+*/
+
+body {
+  font-family: Arial;
+  background-color: #f3f0ff;
+  text-align: center;
+}
+h2 {
+  color:#b13a2c;
+}
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+th {
+  background-color:#b13a2c;
+  color: white;
+  padding: 10px;
+}
+td {
+  padding: 10px;
+}
+button {
+  background-color:#b13a2c;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.add-btn {
+  background-color:#b13a2c;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+/* Edit button - green */
+.edit-btn {
+    background-color: #28a745; /* Green */
+}
+
+.edit-btn:hover {
+    background-color: #218838; /* Darker green */
+}
+.delete-btn {
+    background-color: #dc3545; /* Red */
+}
+
+.delete-btn:hover {
+    background-color: #c82333; /* Darker red */
+}

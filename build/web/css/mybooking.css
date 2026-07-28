@@ -1,0 +1,83 @@
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f3ff;
+    margin:0;
+    padding:20px;
+    text-align:center;
+}
+
+h2{
+    color:#b13a2c;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.table-container{
+    width:100%;
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+}
+
+th{
+    background:#b13a2c;
+    color:white;
+    padding:14px;
+}
+
+td{
+    padding:12px;
+    border:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f8f4ff;
+}
+
+tr:hover{
+    background:#efe8ff;
+}
+
+.pending{
+    color:#ff9800;
+    font-weight:bold;
+}
+
+.approved{
+    color:#28a745;
+    font-weight:bold;
+}
+
+.rejected{
+    color:#dc3545;
+    font-weight:bold;
+}
+
+.no-booking{
+    color:red;
+    font-weight:bold;
+    padding:20px;
+}
+
+.btn-box{
+    margin-top:25px;
+}
+
+.back-btn{
+    display:inline-block;
+    background:#b13a2c;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.back-btn:hover{
+    background:#922d22;
+}

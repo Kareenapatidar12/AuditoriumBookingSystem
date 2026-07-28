@@ -1,0 +1,86 @@
+/* Body and background */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f3ff;
+    margin: 0;
+    padding: 0;
+
+    /* CENTER container */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container box */
+.container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+}
+
+/* Heading */
+h2 {
+    color: #b13a2c;
+    margin-bottom: 25px;
+}
+
+/* Form fields */
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #b13a2c;
+    box-shadow: 0 0 5px rgba(177, 58, 44, 0.5);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #b13a2c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #8f2e23;
+}
+
+/* LINK (Back to Home) */
+.link {
+    display: block;          /* IMPORTANT */
+    margin-top: 18px;
+    text-decoration: none;
+    color: #b13a2c;
+    font-weight: 500;
+    text-align: center;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 25px;
+    }
+}

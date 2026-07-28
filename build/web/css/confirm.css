@@ -1,0 +1,42 @@
+ body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f3f0ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .msg-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            width: 400px;
+            text-align: center;
+        }
+        .success {
+            color: green;
+            font-weight: bold;
+        }
+        .error {
+            color: red;
+            font-weight: bold;
+        }
+        a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #673ab7;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Dec 14, 2025, 5:08:59 PM
+    Author     : Goriii
+*/
+

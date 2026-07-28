@@ -1,0 +1,85 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background:#b13a2c;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login-container {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            padding: 40px;
+            width: 350px;
+            text-align: center;
+        }
+
+        h2 {
+            color:#b13a2c;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        .login-container input:focus {
+            border-color: #673ab7;
+        }
+
+        .btn-login {
+            width: 100%;
+            padding: 10px;
+            background-color:#b13a2c;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-login:hover {
+            background-color: #5e0acc;
+        }
+
+        .error {
+            color: red;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .link {
+            display: block;
+            margin-top: 15px;
+            text-decoration: none;
+            color:#b13a2c;
+            font-weight: 500;
+        }
+
+        .link:hover {
+            text-decoration: underline;
+        }/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Dec 14, 2025, 6:04:50 PM
+    Author     : Goriii
+*/
+
